@@ -1,23 +1,22 @@
 ---
-{
-  "id": "law-labor-dispute",
-  "title": "中华人民共和国劳动争议调解仲裁法",
-  "type": "law",
-  "year": 2007,
-  "short_name": "劳动争议调解仲裁法",
-  "wiki_aliases": [
-    "劳动争议调解仲裁法",
-    "Labor Dispute Mediation and Arbitration Law"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "2007年"
-  ],
-  "amended": "无",
-  "status": "现行有效"
-}
+type: law
+title: 中华人民共和国劳动争议调解仲裁法
+id: law-labor-dispute
+year: 2007
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 无
+short_name: 劳动争议调解仲裁法
+wiki_aliases:
+  - 劳动争议调解仲裁法
+  - Labor Dispute Mediation and Arbitration Law
+ingested_via: put_page
+ingested_at: '2026-06-15T07:15:54.237Z'
+source_kind: put_page
+tags:
+  - 2007年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国劳动争议调解仲裁法
@@ -59,3 +58,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-labor-dispute`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

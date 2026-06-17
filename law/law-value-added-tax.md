@@ -1,24 +1,23 @@
 ---
-{
-  "id": "law-value-added-tax",
-  "title": "中华人民共和国增值税法",
-  "type": "law",
-  "year": 2025,
-  "short_name": "增值税法",
-  "wiki_aliases": [
-    "增值税法",
-    "VAT Law",
-    "Value-Added Tax Law"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "2025年"
-  ],
-  "amended": "2025年12月25日通过",
-  "status": "2026年1月1日施行"
-}
+type: law
+title: 中华人民共和国增值税法
+id: law-value-added-tax
+year: 2025
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 2026年1月1日施行
+amended: 2025年12月25日通过
+short_name: 增值税法
+wiki_aliases:
+  - 增值税法
+  - VAT Law
+  - Value-Added Tax Law
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:35.697Z'
+source_kind: put_page
+tags:
+  - 2025年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国增值税法
@@ -72,3 +71,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-value-added-tax`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

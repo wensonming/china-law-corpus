@@ -1,25 +1,24 @@
 ---
-{
-  "id": "law-labor-contract",
-  "title": "中华人民共和国劳动合同法",
-  "type": "law",
-  "year": 2007,
-  "short_name": "劳动合同法",
-  "wiki_aliases": [
-    "劳动合同法",
-    "Labor Contract Law",
-    "劳动法典",
-    "劳动合同"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "2007年"
-  ],
-  "amended": "2012年修正",
-  "status": "现行有效"
-}
+type: law
+title: 中华人民共和国劳动合同法
+id: law-labor-contract
+year: 2007
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2012年修正
+short_name: 劳动合同法
+wiki_aliases:
+  - 劳动合同法
+  - Labor Contract Law
+  - 劳动法典
+  - 劳动合同
+ingested_via: put_page
+ingested_at: '2026-06-15T07:15:49.257Z'
+source_kind: put_page
+tags:
+  - 2007年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国劳动合同法
@@ -93,3 +92,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-labor-contract`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

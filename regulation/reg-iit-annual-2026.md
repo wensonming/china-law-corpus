@@ -1,24 +1,23 @@
 ---
-{
-  "id": "reg-iit-annual-2026",
-  "title": "2026 年度个人所得税年度汇算清缴办法",
-  "type": "regulation",
-  "year": 2026,
-  "short_name": "个税年度汇算-2026",
-  "wiki_aliases": [
-    "个税汇算",
-    "年度汇算",
-    "2026 个税汇算"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "regulation",
-    "中国法律",
-    "2026年"
-  ],
-  "issuer": "国家税务总局",
-  "status": "2026 年度汇算"
-}
+type: regulation
+title: 2026 年度个人所得税年度汇算清缴办法
+id: reg-iit-annual-2026
+year: 2026
+issuer: 国家税务总局
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 2026 年度汇算
+short_name: 个税年度汇算-2026
+wiki_aliases:
+  - 个税汇算
+  - 年度汇算
+  - 2026 个税汇算
+ingested_via: put_page
+ingested_at: '2026-06-15T07:17:08.404Z'
+source_kind: put_page
+tags:
+  - 2026年
+  - regulation
+  - 中国法律
 ---
 
 # 2026 年度个人所得税年度汇算清缴办法
@@ -56,3 +55,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `reg-iit-annual-2026`
+
+## Timeline
+
+- **2026-06-15** | 2026 新规生效 - 企业合规自查
+- **2026-06-15** | 政策解读 - 派遣 / 劳务派遣实施要点

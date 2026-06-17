@@ -1,24 +1,23 @@
 ---
-{
-  "id": "law-statutory-holiday",
-  "title": "全国年节及纪念日放假办法",
-  "type": "law",
-  "year": 1949,
-  "short_name": "法定节假日",
-  "wiki_aliases": [
-    "法定节假日",
-    "Statutory Holidays",
-    "国假"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "1949年"
-  ],
-  "amended": "2013年修订",
-  "status": "现行有效"
-}
+type: law
+title: 全国年节及纪念日放假办法
+id: law-statutory-holiday
+year: 1949
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2013年修订
+short_name: 法定节假日
+wiki_aliases:
+  - 法定节假日
+  - Statutory Holidays
+  - 国假
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:25.814Z'
+source_kind: put_page
+tags:
+  - 1949年
+  - law
+  - 中国法律
 ---
 
 # 全国年节及纪念日放假办法
@@ -52,3 +51,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-statutory-holiday`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

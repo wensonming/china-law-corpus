@@ -1,25 +1,24 @@
 ---
-{
-  "id": "reg-vat-dispatch-2026",
-  "title": "增值税法实施条例 2026 (含派遣服务税务处理)",
-  "type": "regulation",
-  "year": 2026,
-  "short_name": "增值税新政-劳务派遣-2026",
-  "wiki_aliases": [
-    "增值税新政",
-    "差额纳税",
-    "派遣税务",
-    "增值税法实施条例"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "regulation",
-    "中国法律",
-    "2026年"
-  ],
-  "issuer": "财政部 税务总局",
-  "status": "2026-01-01 施行"
-}
+type: regulation
+title: 增值税法实施条例 2026 (含派遣服务税务处理)
+id: reg-vat-dispatch-2026
+year: 2026
+issuer: 财政部 税务总局
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 2026-01-01 施行
+short_name: 增值税新政-劳务派遣-2026
+wiki_aliases:
+  - 增值税新政
+  - 差额纳税
+  - 派遣税务
+  - 增值税法实施条例
+ingested_via: put_page
+ingested_at: '2026-06-15T07:17:35.643Z'
+source_kind: put_page
+tags:
+  - 2026年
+  - regulation
+  - 中国法律
 ---
 
 # 增值税法实施条例 2026 (含派遣服务税务处理)
@@ -57,3 +56,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `reg-vat-dispatch-2026`
+
+## Timeline
+
+- **2026-06-15** | 2026 新规生效 - 企业合规自查
+- **2026-06-15** | 政策解读 - 派遣 / 劳务派遣实施要点

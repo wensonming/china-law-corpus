@@ -1,25 +1,24 @@
 ---
-{
-  "id": "law-individual-income-tax",
-  "title": "中华人民共和国个人所得税法",
-  "type": "law",
-  "year": 1980,
-  "short_name": "个人所得税法",
-  "wiki_aliases": [
-    "个人所得税法",
-    "IIT Law",
-    "个税法",
-    "个税"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "1980年"
-  ],
-  "amended": "2018年第七次修正",
-  "status": "现行有效"
-}
+type: law
+title: 中华人民共和国个人所得税法
+id: law-individual-income-tax
+year: 1980
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2018年第七次修正
+short_name: 个人所得税法
+wiki_aliases:
+  - 个人所得税法
+  - IIT Law
+  - 个税法
+  - 个税
+ingested_via: put_page
+ingested_at: '2026-06-15T07:15:43.915Z'
+source_kind: put_page
+tags:
+  - 1980年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国个人所得税法
@@ -65,3 +64,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-individual-income-tax`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

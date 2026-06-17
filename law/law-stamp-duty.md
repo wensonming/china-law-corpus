@@ -1,23 +1,22 @@
 ---
-{
-  "id": "law-stamp-duty",
-  "title": "中华人民共和国印花税法",
-  "type": "law",
-  "year": 2021,
-  "short_name": "印花税法",
-  "wiki_aliases": [
-    "印花税法",
-    "Stamp Duty Law"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "2021年"
-  ],
-  "amended": "无",
-  "status": "2022年7月1日施行"
-}
+type: law
+title: 中华人民共和国印花税法
+id: law-stamp-duty
+year: 2021
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 2022年7月1日施行
+amended: 无
+short_name: 印花税法
+wiki_aliases:
+  - 印花税法
+  - Stamp Duty Law
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:19.934Z'
+source_kind: put_page
+tags:
+  - 2021年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国印花税法
@@ -55,3 +54,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-stamp-duty`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

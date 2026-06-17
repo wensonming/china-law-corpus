@@ -1,23 +1,22 @@
 ---
-{
-  "id": "law-tax-administration",
-  "title": "中华人民共和国税收征收管理法",
-  "type": "law",
-  "year": 1992,
-  "short_name": "税收征管法",
-  "wiki_aliases": [
-    "税收征管法",
-    "Tax Administration Law"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "1992年"
-  ],
-  "amended": "2015年修正",
-  "status": "现行有效"
-}
+type: law
+title: 中华人民共和国税收征收管理法
+id: law-tax-administration
+year: 1992
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2015年修正
+short_name: 税收征管法
+wiki_aliases:
+  - 税收征管法
+  - Tax Administration Law
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:30.771Z'
+source_kind: put_page
+tags:
+  - 1992年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国税收征收管理法
@@ -59,3 +58,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-tax-administration`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

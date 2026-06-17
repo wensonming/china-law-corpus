@@ -1,23 +1,22 @@
 ---
-{
-  "id": "reg-probation-2026",
-  "title": "试用期员工管理规范 (2026 修订)",
-  "type": "regulation",
-  "year": 2026,
-  "short_name": "试用期规范-2026",
-  "wiki_aliases": [
-    "试用期",
-    "试用期新规"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "regulation",
-    "中国法律",
-    "2026年"
-  ],
-  "issuer": "人力资源社会保障部",
-  "status": "2026 实施"
-}
+type: regulation
+title: 试用期员工管理规范 (2026 修订)
+id: reg-probation-2026
+year: 2026
+issuer: 人力资源社会保障部
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 2026 实施
+short_name: 试用期规范-2026
+wiki_aliases:
+  - 试用期
+  - 试用期新规
+ingested_via: put_page
+ingested_at: '2026-06-15T07:17:20.351Z'
+source_kind: put_page
+tags:
+  - 2026年
+  - regulation
+  - 中国法律
 ---
 
 # 试用期员工管理规范 (2026 修订)
@@ -55,3 +54,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `reg-probation-2026`
+
+## Timeline
+
+- **2026-06-15** | 2026 新规生效 - 企业合规自查
+- **2026-06-15** | 政策解读 - 派遣 / 劳务派遣实施要点

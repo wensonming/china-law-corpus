@@ -1,24 +1,23 @@
 ---
-{
-  "id": "law-labor",
-  "title": "中华人民共和国劳动法",
-  "type": "law",
-  "year": 1994,
-  "short_name": "劳动法",
-  "wiki_aliases": [
-    "劳动法",
-    "Labor Law",
-    "劳动基准法"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "1994年"
-  ],
-  "amended": "2018年修正",
-  "status": "现行有效"
-}
+type: law
+title: 中华人民共和国劳动法
+id: law-labor
+year: 1994
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2018年修正
+short_name: 劳动法
+wiki_aliases:
+  - 劳动法
+  - Labor Law
+  - 劳动基准法
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:00.317Z'
+source_kind: put_page
+tags:
+  - 1994年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国劳动法
@@ -76,3 +75,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-labor`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

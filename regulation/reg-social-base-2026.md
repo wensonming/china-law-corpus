@@ -1,24 +1,23 @@
 ---
-{
-  "id": "reg-social-base-2026",
-  "title": "2026 年度社会保险缴费基数上下限",
-  "type": "regulation",
-  "year": 2026,
-  "short_name": "社保基数新规-2026",
-  "wiki_aliases": [
-    "社保基数",
-    "2026 社保新规",
-    "社会保险缴费基数"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "regulation",
-    "中国法律",
-    "2026年"
-  ],
-  "issuer": "各省人社厅 + 税务局",
-  "status": "2026 年度执行"
-}
+type: regulation
+title: 2026 年度社会保险缴费基数上下限
+id: reg-social-base-2026
+year: 2026
+issuer: 各省人社厅 + 税务局
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 2026 年度执行
+short_name: 社保基数新规-2026
+wiki_aliases:
+  - 社保基数
+  - 2026 社保新规
+  - 社会保险缴费基数
+ingested_via: put_page
+ingested_at: '2026-06-15T07:17:30.396Z'
+source_kind: put_page
+tags:
+  - 2026年
+  - regulation
+  - 中国法律
 ---
 
 # 2026 年度社会保险缴费基数上下限
@@ -56,3 +55,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `reg-social-base-2026`
+
+## Timeline
+
+- **2026-06-15** | 2026 新规生效 - 企业合规自查
+- **2026-06-15** | 政策解读 - 派遣 / 劳务派遣实施要点

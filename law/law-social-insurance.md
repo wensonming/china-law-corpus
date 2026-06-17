@@ -1,24 +1,23 @@
 ---
-{
-  "id": "law-social-insurance",
-  "title": "中华人民共和国社会保险法",
-  "type": "law",
-  "year": 2010,
-  "short_name": "社会保险法",
-  "wiki_aliases": [
-    "社保法",
-    "社会保险法",
-    "Social Insurance Law"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "2010年"
-  ],
-  "amended": "2018年修正",
-  "status": "现行有效"
-}
+type: law
+title: 中华人民共和国社会保险法
+id: law-social-insurance
+year: 2010
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2018年修正
+short_name: 社会保险法
+wiki_aliases:
+  - 社保法
+  - 社会保险法
+  - Social Insurance Law
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:15.055Z'
+source_kind: put_page
+tags:
+  - 2010年
+  - law
+  - 中国法律
 ---
 
 # 中华人民共和国社会保险法
@@ -64,3 +63,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-social-insurance`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照

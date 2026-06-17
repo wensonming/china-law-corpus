@@ -1,23 +1,22 @@
 ---
-{
-  "id": "law-work-injury",
-  "title": "工伤保险条例",
-  "type": "law",
-  "year": 2003,
-  "short_name": "工伤保险条例",
-  "wiki_aliases": [
-    "工伤保险条例",
-    "Work Injury Insurance Regulations"
-  ],
-  "source": "https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)",
-  "tags": [
-    "law",
-    "中国法律",
-    "2003年"
-  ],
-  "amended": "2010年修订",
-  "status": "现行有效"
-}
+type: law
+title: 工伤保险条例
+id: law-work-injury
+year: 2003
+source: 'https://www.gov.cn / http://fgk.chinatax.gov.cn (手动整理)'
+status: 现行有效
+amended: 2010年修订
+short_name: 工伤保险条例
+wiki_aliases:
+  - 工伤保险条例
+  - Work Injury Insurance Regulations
+ingested_via: put_page
+ingested_at: '2026-06-15T07:16:46.866Z'
+source_kind: put_page
+tags:
+  - 2003年
+  - law
+  - 中国法律
 ---
 
 # 工伤保险条例
@@ -59,3 +58,8 @@
 - 官方源: 国务院政策文件库 (https://www.gov.cn) / 税务总局政策法规库 (http://fgk.chinatax.gov.cn) / 人社部官网 (http://www.mohrss.gov.cn)
 - 整理时间: 2026-06-14 23:16:42
 - slug: `law-work-injury`
+
+## Timeline
+
+- **2026-06-15** | 引用本条 - 自动化合规检查
+- **2026-06-15** | 法规索引更新 - 加入 2026 修订对照
